@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #F4EFE3;
+  --color-dark: #1B1713;
+  --color-coffee: #5A3825;
+  --color-maroon: #5B1F2A;
+  --color-wood: #A87845;
+  --color-beige: #EFE4D0;
+}
+
+:root {
+  --background: #F4EFE3;
+  --foreground: #1B1713;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif; /* We will add a nice serif or sans-serif later */
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4EFE3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5B1F2A;
+  border-radius: 4px;
+}
+
+/* Utilities for hand-drawn look */
+@layer utilities {
+  .border-handdrawn {
+    border: 2px solid #5B1F2A;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+}
