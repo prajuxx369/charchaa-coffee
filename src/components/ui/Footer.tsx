@@ -10,14 +10,11 @@ export default function Footer() {
           {/* Brand */}
           <div className="flex flex-col items-center md:items-start">
             <div className="flex flex-col items-center md:items-start mb-4">
-              {/* <img src="/logo.png" alt="Charchaa Logo" className="h-16 w-auto mix-blend-screen brightness-0 invert" onError={(e) => {
-                (e.target as HTMLImageElement).style.display = 'none';
-                (e.target as HTMLImageElement).nextElementSibling?.classList.remove('hidden');
-              }} /> */}
-              <span className="flex items-center gap-3 text-cream tracking-tight">
-                <span style={{ fontFamily: 'var(--font-rozha), serif' }} className="text-4xl font-bold">चर्चा</span>
-                <span className="font-playfair text-2xl font-light uppercase tracking-widest mt-1">Coffee</span>
-              </span>
+              <img 
+                src="/logo.jpg.png" 
+                alt="Charchaa Logo" 
+                className="h-20 w-auto invert mix-blend-screen opacity-90"
+              />
             </div>
             <p className="text-beige/70 mb-6 max-w-xs">Where every cup starts a conversation.</p>
             <div className="flex space-x-4">
