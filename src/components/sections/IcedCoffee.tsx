@@ -11,8 +11,8 @@ const icedCoffees = [
   { name: "Iced Americano", price: "₹90", img: "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&q=80&w=800" },
   { name: "Iced Latte", price: "₹110", img: "https://images.unsplash.com/photo-1589396575653-c09c794ff6a6?auto=format&fit=crop&q=80&w=800" },
   { name: "Hazelnut Iced Latte", price: "₹130", img: "https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&q=80&w=800" },
-  { name: "Vanilla Iced Latte", price: "₹130", img: "https://images.unsplash.com/photo-1499961024600-ad094db62acd?auto=format&fit=crop&q=80&w=800" },
-  { name: "Strawberry Iced Latte", price: "₹140", img: "https://images.unsplash.com/photo-1595981267035-7b04d84b51ad?auto=format&fit=crop&q=80&w=800" },
+  { name: "Vanilla Iced Latte", price: "₹130", img: "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=800" },
+  { name: "Strawberry Iced Latte", price: "₹140", img: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&q=80&w=800" },
   { name: "Iced Cortado", price: "₹130", img: "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=800" },
   { name: "Classic Cold Coffee", price: "₹90", img: "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&q=80&w=800" },
   { name: "Caramel Iced Latte", price: "₹110", img: "https://images.unsplash.com/photo-1557142046-c704a3adf364?auto=format&fit=crop&q=80&w=800" },
@@ -50,11 +50,11 @@ export default function IcedCoffee() {
     <div ref={containerRef} className="py-24 overflow-hidden relative">
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-dark/80 z-10 mix-blend-multiply"></div>
+        <div className="absolute inset-0 bg-[#1B1713]/85 z-10"></div>
         <img 
-          src="https://images.unsplash.com/photo-1461023058943-07cb1ceac002?auto=format&fit=crop&q=80&w=2000" 
+          src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&q=80&w=2000" 
           alt="Iced Coffee Background" 
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover opacity-60"
         />
       </div>
 
